@@ -214,6 +214,10 @@ BBPlugin.register('creative_mode_plus', {
     min_version: '5.0.0',
     variant: 'both',
     has_changelog: true,
+    creation_date: '2026-12-18',
+    website: 'https://github.com/Bahrmann-Development/blockbench-creative-mode-plus',
+    repository: 'https://github.com/Bahrmann-Development/blockbench-creative-mode-plus',
+    bug_tracker: 'https://github.com/Bahrmann-Development/blockbench-creative-mode-plus/issues',
     onload() {
         registerTexts();
 
